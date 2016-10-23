@@ -3,9 +3,9 @@ The Eden is a device, originally conceived of at the University of New Hampshire
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=3l_xaS2rRv4
 " target="_blank"><img src="http://img.youtube.com/vi/3l_xaS2rRv4/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="10" /></a>
 
-This project is no longer being actively pursued by any of its original founders and it is their hope that other groups will find their work to be useful and to further develop the Eden system into something that is usefull for themselves. Some info has been lost between the time when we actually did this (August of 2015) and now, but it is our hope people who find this useful can rebuild missing items and increase the devices capabilities.
+This project is no longer being actively pursued by any of its original founders and it is their hope that other groups will find their work to be useful and to further develop the Eden system into something that they can benefit from. Some info has been lost between the time when we actually did this (August of 2015) and now, but it is our hope people who find this useful can rebuild missing items and further develop the device's capabilities.
 
 #Hardware needed:
 - 1 [Arduino Mega](https://store-usa.arduino.cc/collections/products-atheart/products/arduino-mega-2560-rev3)
