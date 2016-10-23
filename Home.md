@@ -1,7 +1,9 @@
 # Eden
 The Eden is a device, originally conceived of at the University of New Hampshire by Ian Gagnon, Annette Conticchio, Devin Kehler, Michael Gingrich, and Brian Parker that is intended to be used to measure the amount of water that flows from a water source in developing countries. The video below explains a bit about the original idea and its potential.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3l_xaS2rRv4" frameborder="0" allowfullscreen></iframe>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=3l_xaS2rRv4
+" target="_blank"><img src="http://img.youtube.com/vi/3l_xaS2rRv4/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 This project is no longer being actively pursued by any of its original founders and it is their hope that other groups will find their work to be useful and to further develop the Eden system into something that is usefull for themselves. Some info has been lost between the time when we actually did this (August of 2015) and now, but it is our hope people who find this useful can rebuild missing items and increase the devices capabilities.
 
